@@ -1,0 +1,11 @@
+den_quat.c:24:13:Button_Init	32	static
+den_quat.c:38:16:Button_Update	24	static
+den_quat.c:65:13:Den_UpdateOutput	16	static
+den_quat.c:103:13:Fan_UpdateOutput	16	static
+den_quat.c:116:13:Fan_Toggle	8	static
+den_quat.c:127:6:DenQuat_Init	8	static
+den_quat.c:145:6:DenQuat_Process	16	static
+den_quat.c:186:12:DenQuat_GetDenState	4	static
+den_quat.c:191:9:DenQuat_IsDenOn	4	static
+den_quat.c:196:13:DenQuat_GetQuatLevel	4	static
+den_quat.c:201:15:DenQuat_GetScreen	4	static
